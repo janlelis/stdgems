@@ -1,5 +1,11 @@
 # Change Log
 
+## 5.35.0
+
+- Ruby release 4.0.10: Update json
+  Ruby release 3.4.13: No change
+  Ruby release 3.3.14: No change
+
 ## 5.34.0
 
 - Ruby release 4.0.9, 4.0.8: Update prism
